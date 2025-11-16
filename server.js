@@ -30,12 +30,15 @@ app.get("/ventas", (req, res) => {
   res.json(db.data.ventas);
 });
 
-// SaaS – Analítica automátizada
+// SaaS – Analítica automática
 app.get("/analytics", (req, res) => {
   res.json(analytics.generate(db.data));
 });
 
-// Servidor IaaS
-app.listen(3000, () => {
-  console.log("✔ Servidor IaaS corriendo en http://localhost:3000");
+// ⛔ ESTE ERA EL PROBLEMA: SOLO ESCUCHABAS EN 3000
+// ⬇️ SOLUCIÓN PARA RENDER
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
+  console.log(`✔ Servidor corriendo correctamente en el puerto ${PORT}`);
 });
