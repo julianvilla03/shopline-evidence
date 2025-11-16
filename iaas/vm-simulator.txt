@@ -1,0 +1,9 @@
+Simulación de máquina virtual IaaS:
+-------------------------------
+Sistema operativo: Linux Ubuntu 22.04
+Memoria asignada: 4 GB
+Procesadores virtuales: 2
+Servicios ejecutándose:
+ - Servidor Node.js (Express)
+ - Motor de analítica SaaS
+ - Base de datos PaaS simulada

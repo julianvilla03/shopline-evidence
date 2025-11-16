@@ -1,0 +1,17 @@
+{
+  "inventario": [
+    { "id": 1, "producto": "Laptop Gamer", "stock": 12, "precio": 4500000 },
+    { "id": 2, "producto": "Mouse Inalámbrico", "stock": 80, "precio": 75000 },
+    { "id": 3, "producto": "Teclado Mecánico RGB", "stock": 45, "precio": 230000 }
+  ],
+  "usuarios": [
+    { "id": 1, "nombre": "Carlos Ruiz", "compras": 5 },
+    { "id": 2, "nombre": "Ana Torres", "compras": 12 },
+    { "id": 3, "nombre": "Julian Díaz", "compras": 20 }
+  ],
+  "ventas": [
+    { "id": 1, "producto": "Laptop Gamer", "cantidad": 2, "total": 9000000 },
+    { "id": 2, "producto": "Mouse Inalámbrico", "cantidad": 10, "total": 750000 },
+    { "id": 3, "producto": "Teclado Mecánico RGB", "cantidad": 3, "total": 690000 }
+  ]
+}
